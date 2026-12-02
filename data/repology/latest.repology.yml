@@ -1,15 +1,36 @@
-- repo: nix_stable_24_11
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: diskus
+  binname: diskus
   visiblename: diskus
-  version: 0.7.0
-  origversion: null
-  status: outdated
+  version: 0.9.0
+  origversion: 0.9.0-2
+  status: newest
   summary: Minimal, fast alternative to 'du -sh'
-  maintainers:
-    - severin@fuerbringer.info
   licenses:
-    - Apache-2.0
-    - MIT
+    - Apache-2.0 OR MIT
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: diskus
+  binname: diskus
+  visiblename: diskus
+  version: 0.9.0
+  origversion: 0.9.0-2
+  status: newest
+  summary: Minimal, fast alternative to 'du -sh'
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: diskus
+  binname: diskus
+  visiblename: diskus
+  version: 0.9.0
+  origversion: 0.9.0-2
+  status: newest
+  summary: Minimal, fast alternative to 'du -sh'
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: diskus
@@ -97,39 +118,6 @@
     - Apache-2
   categories:
     - sysutils
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: diskus
-  binname: diskus
-  visiblename: diskus
-  version: 0.9.0
-  origversion: 0.9.0-2
-  status: newest
-  summary: Minimal, fast alternative to 'du -sh'
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: diskus
-  binname: diskus
-  visiblename: diskus
-  version: 0.9.0
-  origversion: 0.9.0-2
-  status: newest
-  summary: Minimal, fast alternative to 'du -sh'
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: diskus
-  binname: diskus
-  visiblename: diskus
-  version: 0.9.0
-  origversion: 0.9.0-2
-  status: newest
-  summary: Minimal, fast alternative to 'du -sh'
-  licenses:
-    - Apache-2.0 OR MIT
 - repo: nix_stable_24_05
   srcname: diskus
   visiblename: diskus
@@ -137,6 +125,18 @@
   origversion: null
   status: outdated
   summary: A minimal, fast alternative to 'du -sh'
+  maintainers:
+    - severin@fuerbringer.info
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_24_11
+  srcname: diskus
+  visiblename: diskus
+  version: 0.7.0
+  origversion: null
+  status: outdated
+  summary: Minimal, fast alternative to 'du -sh'
   maintainers:
     - severin@fuerbringer.info
   licenses:
@@ -187,17 +187,6 @@
   summary: Minimal, fast alternative to 'du -sh'
   maintainers:
     - fallback-mnt-nix@repology
-- repo: parabola
-  subrepo: extra
-  srcname: diskus
-  binname: diskus
-  visiblename: diskus
-  version: 0.9.0
-  origversion: 0.9.0-2
-  status: newest
-  summary: Minimal, fast alternative to 'du -sh'
-  licenses:
-    - Apache-2.0 OR MIT
 - repo: scoop
   subrepo: extras
   binname: diskus
