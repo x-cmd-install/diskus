@@ -45,22 +45,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,274 · **Forks**: 49 · **Open issues**: 35 · **Contributors**: 12
+- **Stars**: 1,274 · **Forks**: 50 · **Open issues**: 35 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 18 · **Open PRs**: 7 · **Closed issues**: 25 · **Open issues**: 10 · **Commits**: 123
+- **Releases**: 10 · **Merged PRs**: 18 · **Open PRs**: 8 · **Closed issues**: 25 · **Open issues**: 10 · **Commits**: 123
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 2 | 0 | 2 | 0 |
-| 360d | 2025-12-15 | 0 | 4 | 4 | 0 | 2 | 1 |
-| last720d | 2024-12-20 | 2 | 5 | 5 | 0 | 2 | 27 |
+| 30d | 2026-11-11 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 3 | 0 | 2 | 0 |
+| 360d | 2025-12-16 | 0 | 1 | 5 | 0 | 2 | 1 |
+| last720d | 2024-12-21 | 2 | 5 | 6 | 0 | 2 | 27 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for diskus lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:59:34Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:30:48Z._
