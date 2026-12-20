@@ -49,18 +49,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 18 · **Open PRs**: 11 · **Closed issues**: 25 · **Open issues**: 10 · **Commits**: 123
+- **Releases**: 10 · **Merged PRs**: 18 · **Open PRs**: 12 · **Closed issues**: 25 · **Open issues**: 10 · **Commits**: 123
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 5 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last180d | 2026-06-22 | 0 | 0 | 6 | 0 | 2 | 0 |
-| 360d | 2025-12-24 | 0 | 1 | 8 | 0 | 2 | 1 |
-| last720d | 2024-12-29 | 1 | 4 | 9 | 0 | 2 | 20 |
+| 30d | 2026-11-20 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 6 | 0 | 1 | 0 |
+| last180d | 2026-06-23 | 0 | 0 | 7 | 0 | 2 | 0 |
+| 360d | 2025-12-25 | 0 | 1 | 9 | 0 | 2 | 1 |
+| last720d | 2024-12-30 | 1 | 4 | 10 | 0 | 2 | 20 |
 
 ## Release assets
 
@@ -86,6 +86,18 @@ Lowest-scoring checks:
 | [diskus_0.9.0_armhf.deb](https://github.com/sharkdp/diskus/releases/download/v0.9.0/diskus_0.9.0_armhf.deb) | 362.6 KiB | `runtime/deb/armhf` |
 | [diskus_0.9.0_i686.deb](https://github.com/sharkdp/diskus/releases/download/v0.9.0/diskus_0.9.0_i686.deb) | 395.2 KiB | `other` |
 
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/diskus). **12** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.9.0` | ✅ latest |
+| Homebrew | `0.9.0` | ✅ latest |
+| Nix unstable | `0.9.0` | ✅ latest |
+| Void | `0.7.0` | ⚠️ outdated |
+| Alpine edge | `0.8.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for diskus lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `diskus` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +107,4 @@ Install metadata for diskus lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:23:14Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:12:40Z._
