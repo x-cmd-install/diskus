@@ -55,12 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 6 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 6 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 7 | 0 | 2 | 0 |
-| 360d | 2025-12-25 | 0 | 1 | 9 | 0 | 2 | 1 |
-| last720d | 2024-12-30 | 1 | 4 | 10 | 0 | 2 | 20 |
+| 30d | 2026-11-21 | 0 | 0 | 6 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 6 | 0 | 1 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 7 | 0 | 2 | 0 |
+| 360d | 2025-12-26 | 0 | 1 | 9 | 0 | 2 | 1 |
+| last720d | 2024-12-31 | 1 | 4 | 10 | 0 | 2 | 20 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for diskus lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:12:40Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:49:36Z._
